@@ -2,6 +2,8 @@
 
 Application de bureau Python / PySide6 pour récupérer les playlists d'un compte Spotify et exporter leurs morceaux en CSV.
 
+![Spotify Playlist Exporter](./Spotify Playlist Exporter.png)
+
 ## Fonctionnalités
 
 - Connexion Spotify via OAuth 2.0 Authorization Code avec PKCE (pas de Client Secret à stocker).
