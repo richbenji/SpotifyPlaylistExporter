@@ -123,3 +123,7 @@ dmypy.json
 # Pyre type checker
 .pyre/
 /Client ID.txt
+
+# Configuration PyCharm / JetBrains
+.idea/
+
